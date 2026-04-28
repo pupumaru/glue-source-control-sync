@@ -1,0 +1,23 @@
+{
+  "name": "glue-source-control-sync",
+  "version": "0.1.0",
+  "bin": {
+    "app": "bin/app.ts"
+  },
+  "scripts": {
+    "build": "tsc",
+    "synth": "cdk synth",
+    "deploy": "cdk deploy",
+    "diff": "cdk diff"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "typescript": "~5.7",
+    "aws-cdk": "^2"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "^2",
+    "constructs": "^10",
+    "source-map-support": "^0.5"
+  }
+}
